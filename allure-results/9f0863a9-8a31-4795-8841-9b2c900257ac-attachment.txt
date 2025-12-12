@@ -1,0 +1,12 @@
+
+=== СОЗДАНИЕ ПОЛЬЗОВАТЕЛЯ ===
+Email: test_2025120920365170@example.com
+Статус регистрации: 200
+Ответ регистрации: {"success":true,"user":{"email":"test_2025120920365170@example.com","name":"Гаврилов Савва Валерьянович"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mzg1ZTM0OTg0MjcwMDAxYmU...
+Извлеченный токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+
+DEBUG: Токен для получения заказов: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mzg1ZTM0OTg0MjcwMDAxYmUxNmQwMiIsImlhdCI6MTc2NTMwMTgxMiwiZXhwIjoxNzY1MzAzMDEyfQ.MYfS8OOfjFLAAo2bItuSyQqsIQ-karsxHeKADY860u8
+DEBUG: Длина токена: 178
+DEBUG: Статус ответа: 200
+DEBUG: Тело ответа: {"success":true,"orders":[],"total":329333,"totalToday":848}
+Статус удаления пользователя: 202

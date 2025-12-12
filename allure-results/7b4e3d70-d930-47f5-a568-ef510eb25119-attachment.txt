@@ -1,0 +1,13 @@
+
+=== СОЗДАНИЕ ПОЛЬЗОВАТЕЛЯ ===
+Email: test_2025120920113819@example.com
+Статус регистрации: 200
+Ответ регистрации: {"success":true,"user":{"email":"test_2025120920113819@example.com","name":"Валерьян Аверьянович Наумов"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mzg1ODRhOTg0MjcwMDAxYmU...
+DEBUG: Получен токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+Извлеченный токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+
+DEBUG: Токен для теста без ингредиентов: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+DEBUG: Статус ответа: 400
+DEBUG: Тело ответа: {"success":false,"message":"Ingredient ids must be provided"}
+DEBUG: Полное сообщение: Ingredient ids must be provided
+Статус удаления пользователя: 403
