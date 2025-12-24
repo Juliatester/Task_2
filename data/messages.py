@@ -6,3 +6,4 @@ class ErrorMessages:
     JWT_EXPIRED = "jwt expired"
     NO_INGREDIENTS = "Ingredient ids must be provided"
     INVALID_INGREDIENTS = "One or more ids provided are incorrect"
+

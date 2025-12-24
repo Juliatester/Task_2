@@ -1,8 +1,6 @@
 import pytest
-import allure
 from helpers.api_client import StellarBurgersApi
 from helpers.generators import UserGenerator, OrderGenerator
-from helpers.messages import ErrorMessages
 
 
 @pytest.fixture
@@ -18,11 +16,6 @@ def user_generator():
 @pytest.fixture
 def order_generator():
     return OrderGenerator()
-
-
-@pytest.fixture
-def error_messages():
-    return ErrorMessages
 
 
 @pytest.fixture
@@ -42,12 +35,14 @@ def create_test_user(api, user_generator):
     print(f"Статус регистрации: {response.status_code}")
     print(f"Ответ регистрации: {response.text[:200]}...")
     
-    assert response.status_code == 200, f"Ошибка регистрации: {response.text}"
+    if response.status_code != 200:
+        raise Exception(f"Ошибка регистрации: {response.text}")
     
     access_token = api.extract_access_token(response)
     print(f"Извлеченный токен: {access_token[:50] if access_token else 'Нет токена'}...")
     
-    assert access_token, f"Не удалось извлечь токен. Ответ: {response.text}"
+    if not access_token:
+        raise Exception(f"Не удалось извлечь токен. Ответ: {response.text}")
     
     user_data["accessToken"] = access_token
     
@@ -75,7 +70,8 @@ def create_user_with_ingredients(create_test_user, get_ingredient_ids):
 def get_ingredient_ids(api):
     """Получение ID ингредиентов"""
     response = api.get_ingredients()
-    assert response.status_code == 200
+    if response.status_code != 200:
+        raise Exception(f"Ошибка получения ингредиентов: {response.text}")
     
     ingredients = response.json()["data"]
     return [ingredient["_id"] for ingredient in ingredients[:2]]

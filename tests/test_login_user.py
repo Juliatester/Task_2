@@ -1,8 +1,6 @@
 import pytest
 import allure
-from helpers.messages import ErrorMessages
-from helpers.urls import Urls
-from helpers.generators import UserGenerator
+from data.messages import ErrorMessages
 
 
 @allure.feature("Логин пользователя")
@@ -38,10 +36,10 @@ class TestLoginUser:
         ("", "password123"),
         ("test@mail.com", "")
     ])
-    def test_login_invalid_credentials_fails(self, api, email, password, error_messages):
+    def test_login_invalid_credentials_fails(self, api, email, password):
         response = api.login_user(email, password)
         
         assert response.status_code == 401
         response_data = response.json()
         assert response_data["success"] == False
-        assert error_messages.INCORRECT_CREDENTIALS in response_data["message"]
+        assert ErrorMessages.INCORRECT_CREDENTIALS in response_data["message"]

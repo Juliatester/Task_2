@@ -1,5 +1,6 @@
 import pytest
 import allure
+from data.messages import ErrorMessages
 
 
 @allure.feature("Создание пользователя")
@@ -25,7 +26,7 @@ class TestCreateUser:
         api.delete_user(access_token, user_data["email"])
     
     @allure.title("Создание пользователя, который уже зарегистрирован")
-    def test_create_existing_user_fails(self, api, user_generator, error_messages):
+    def test_create_existing_user_fails(self, api, user_generator):
         user_data = user_generator.generate_user_data()
         response1 = api.register_user(
             user_data["email"],
@@ -43,7 +44,7 @@ class TestCreateUser:
         assert response2.status_code == 403
         response_data = response2.json()
         assert response_data["success"] == False
-        assert error_messages.EMAIL_ALREADY_EXISTS in response_data["message"]
+        assert ErrorMessages.EMAIL_ALREADY_EXISTS in response_data["message"]
         
         api.delete_user(access_token, user_data["email"])
     
@@ -53,7 +54,7 @@ class TestCreateUser:
         ("password", ""),
         ("name", "")
     ])
-    def test_create_user_missing_field_fails(self, api, user_generator, field, value, error_messages):
+    def test_create_user_missing_field_fails(self, api, user_generator, field, value):
         user_data = user_generator.generate_user_data()
         user_data[field] = value
         
@@ -66,4 +67,4 @@ class TestCreateUser:
         assert response.status_code == 403
         response_data = response.json()
         assert response_data["success"] == False
-        assert error_messages.REQUIRED_FIELD in response_data["message"]
+        assert ErrorMessages.REQUIRED_FIELD in response_data["message"]
