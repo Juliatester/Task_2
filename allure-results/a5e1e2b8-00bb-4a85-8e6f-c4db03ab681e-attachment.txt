@@ -1,0 +1,7 @@
+
+=== СОЗДАНИЕ ПОЛЬЗОВАТЕЛЯ ===
+Email: test_2025122412070043@example.com
+Статус регистрации: 200
+Ответ регистрации: {"success":true,"user":{"email":"test_2025122412070043@example.com","name":"Щукина София Валериевна"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NGJhZDM1OTg0MjcwMDAxYmUyNmZ...
+Извлеченный токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+Статус удаления пользователя: 202

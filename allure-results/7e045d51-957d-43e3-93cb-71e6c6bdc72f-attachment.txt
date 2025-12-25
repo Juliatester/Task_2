@@ -1,0 +1,12 @@
+
+=== СОЗДАНИЕ ПОЛЬЗОВАТЕЛЯ ===
+Email: test_2025120920201783@example.com
+Статус регистрации: 200
+Ответ регистрации: {"success":true,"user":{"email":"test_2025120920201783@example.com","name":"Светлана Андреевна Дементьева"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mzg1YTUyOTg0MjcwMDAxY...
+Извлеченный токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+
+DEBUG: Токен для получения заказов: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mzg1YTUyOTg0MjcwMDAxYmUxNmIxNCIsImlhdCI6MTc2NTMwMDgxOCwiZXhwIjoxNzY1MzAyMDE4fQ.PyqZB0h9H3YsJKQA_3LU6B3TC0-uyvIXg1Nb5mYydp4
+DEBUG: Длина токена: 178
+DEBUG: Статус ответа: 200
+DEBUG: Тело ответа: {"success":true,"orders":[],"total":329291,"totalToday":817}
+Статус удаления пользователя: 202

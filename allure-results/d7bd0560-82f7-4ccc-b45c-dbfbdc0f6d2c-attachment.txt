@@ -1,0 +1,7 @@
+
+=== СОЗДАНИЕ ПОЛЬЗОВАТЕЛЯ ===
+Email: test_2025122412070531@example.com
+Статус регистрации: 200
+Ответ регистрации: {"success":true,"user":{"email":"test_2025122412070531@example.com","name":"Зинаида Владимировна Владимирова"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NGJhZDNhOTg0MjcwMD...
+Извлеченный токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+Статус удаления пользователя: 202

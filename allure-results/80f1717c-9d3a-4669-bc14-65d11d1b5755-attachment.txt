@@ -1,0 +1,3 @@
+
+DEBUG: Статус ответа с невалидным токеном: 403
+DEBUG: Тело ответа: {"success":false,"message":"jwt malformed"}

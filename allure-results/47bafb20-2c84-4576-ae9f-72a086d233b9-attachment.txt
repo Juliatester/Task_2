@@ -1,0 +1,22 @@
+
+=== СОЗДАНИЕ ПОЛЬЗОВАТЕЛЯ ===
+Email: test_2025120920113897@example.com
+Статус регистрации: 200
+Ответ регистрации: {"success":true,"user":{"email":"test_2025120920113897@example.com","name":"Агата Николаевна Шарова"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mzg1ODRiOTg0MjcwMDAxYmUxNmE...
+DEBUG: Получен токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+Извлеченный токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+
+DEBUG: Невалидные ID: ['invalid_988294', 'wrong_201240']
+DEBUG: Статус ответа: 500
+DEBUG: Тело ответа: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Internal Server Error</pre>
+</body>
+</html>
+
+Статус удаления пользователя: 403

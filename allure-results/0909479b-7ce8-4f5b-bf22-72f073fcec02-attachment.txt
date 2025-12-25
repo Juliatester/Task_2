@@ -1,0 +1,14 @@
+
+=== СОЗДАНИЕ ПОЛЬЗОВАТЕЛЯ ===
+Email: test_2025120920114280@example.com
+Статус регистрации: 200
+Ответ регистрации: {"success":true,"user":{"email":"test_2025120920114280@example.com","name":"Кононов Ладимир Филатович"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mzg1ODRmOTg0MjcwMDAxYmUxN...
+DEBUG: Получен токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+Извлеченный токен: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZC...
+
+DEBUG: Токен для получения заказов: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mzg1ODRmOTg0MjcwMDAxYmUxNmEzMSIsImlhdCI6MTc2NTMwMDMwMywiZXhwIjoxNzY1MzAxNTAzfQ.8D7-BPki1M-88pHuGcVLL2aocAONKtH6-HSVDyhZWvw
+DEBUG: Длина токена: 178
+DEBUG: Статус ответа: 403
+DEBUG: Тело ответа: {"success":false,"message":"jwt malformed"}
+DEBUG: Ошибка получения заказов: jwt malformed
+Статус удаления пользователя: 403
